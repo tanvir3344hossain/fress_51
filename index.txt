@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tanvir Portfolio</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:#333;
+color:white;
+padding:30px;
+}
+
+header img{
+width:150px;
+height:150px;
+border-radius:50%;
+margin-top:10px;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+}
+
+h2{
+color:#333;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+padding:5px;
+}
+
+footer{
+background:#333;
+color:white;
+padding:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Tanvir Hossain</h1>
+<p>C++ Learner | Problem Solver</p>
+
+<img src="pic.jpg">
+
+</header>
+
+<section>
+
+<h2>About Me</h2>
+
+<p>
+I am learning C++ programming and competitive programming.
+I love solving problems on programming platforms.
+</p>
+
+</section>
+
+<section>
+
+<h2>Skills</h2>
+
+<ul>
+<li>C++</li>
+<li>Problem Solving</li>
+<li>Basic Algorithms</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Projects</h2>
+
+<ul>
+<li>Calculator Program (C++)</li>
+<li>Days to Years Converter</li>
+<li>Codeforces Problem Solutions</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Contact</h2>
+
+<p>Email: tanvir@example.com</p>
+<p>Facebook: fb.com/username</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Tanvir Hossain</p>
+
+</footer>
+
+</body>
+</html>
